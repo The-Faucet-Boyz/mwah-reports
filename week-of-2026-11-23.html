@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MWAH — Week of November 10 – 15, 2026</title>
+  <title>MWAH — Week of November 16 – 22, 2026</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -300,18 +300,18 @@
   <div class="hero-inner">
     <p class="hero-brand">MWAH CRM · Weekly Deploy Report</p>
     <h1>This week at MWAH</h1>
-    <p class="hero-date">November 10 – 15, 2026</p>
+    <p class="hero-date">November 16 – 22, 2026</p>
     <div class="hero-stats">
       <div class="hero-stat">
-        <div class="hero-stat-num">30+</div>
+        <div class="hero-stat-num">25+</div>
         <div class="hero-stat-label">improvements shipped</div>
       </div>
       <div class="hero-stat">
-        <div class="hero-stat-num">2</div>
+        <div class="hero-stat-num">3</div>
         <div class="hero-stat-label">CRM versions deployed</div>
       </div>
       <div class="hero-stat">
-        <div class="hero-stat-num">Automation</div>
+        <div class="hero-stat-num">Inventory</div>
         <div class="hero-stat-label">biggest focus area</div>
       </div>
     </div>
@@ -325,20 +325,20 @@
     <div class="card-grid">
 
       <article class="card highlight">
-        <div class="card-icon">🤖</div>
+        <div class="card-icon">📦</div>
         <div class="card-body">
-          <h3>Auto-proposals got a full overhaul — smarter rules, rep-specific sending, and one clean settings home</h3>
-          <p>The proposal automation system was rebuilt top to bottom this week. Reps can now be set as individual senders, Hooser's copy bank is in, and the sales lead's scenario rules are live. All proposal settings moved into a single redesigned Admin tab so there's no more hunting across screens. And open proposals now close automatically whenever a matching order comes in — less manual cleanup for everyone.</p>
-          <span class="card-tag tag-feature">Auto-Proposals</span>
+          <h3>Inventory is simpler: one task count, a clear "Low supply" signal, and a dot that tells you when to look</h3>
+          <p>The Inventory screen was streamlined this week. Stores at 14 days of supply or less now show as Low supply, every follow-up for a store folds into one task, and a single count on the To do list replaces the pile of badges. A sidebar dot appears at login when something needs you, and the product and stock filters on By Store are back.</p>
+          <span class="card-tag tag-feature">Inventory</span>
         </div>
       </article>
 
       <article class="card highlight">
-        <div class="card-icon">📅</div>
+        <div class="card-icon">🤖</div>
         <div class="card-body">
-          <h3>Calendar and tasks are reliable again — interrupted saves recover, stuck meetings clear, nothing gets lost</h3>
-          <p>A focused reliability pass on Calendar and Tasks landed mid-week and finished strong on Saturday. Interrupted Google Calendar saves now recover automatically, task edits are preserved on reconnect, abandoned Google Meet setups get cleared, and the legacy activity write paths were unified so Calendar entries stop going missing. The false "Some items may be missing" warning is gone too.</p>
-          <span class="card-tag tag-fix">Calendar + Tasks</span>
+          <h3>Automatic proposals reach the right buyer, with samples and swag included</h3>
+          <p>Automatic proposals now go to the buyer who placed the store's latest order, and replies land in the shared sales inbox. Reps can attach samples and swag that carry into the next run, POSaBIT stores get starter and restart case suggestions, and sending is controlled from one place now that the pilot list is retired.</p>
+          <span class="card-tag tag-feature">Auto-Proposals</span>
         </div>
       </article>
 
@@ -346,41 +346,76 @@
   </section>
 
   <section class="section">
-    <div class="section-title">🗓️ Calendar + Route planning</div>
+    <div class="section-title">🛍️ Buyer portal</div>
     <div class="card-grid">
 
       <article class="card">
-        <div class="card-icon">🗺️</div>
-        <h3>Scheduling an event now saves your current route</h3>
-        <p>When a rep schedules a store visit, the app now saves the route they were working on at the time. The map legend is also visible on phones, and store-name filters now match on a single word so it's faster to narrow down a list.</p>
-        <span class="card-tag tag-feature">Route + Calendar</span>
+        <div class="card-icon">🏷️</div>
+        <h3>Buyers see their store's real public name everywhere</h3>
+        <p>The buyer portal and buyer emails now use each store's external name instead of internal labels. Two locations with the same name stay easy to tell apart.</p>
+        <span class="card-tag tag-portal">Buyer Portal</span>
       </article>
 
       <article class="card">
-        <div class="card-icon">📋</div>
-        <h3>Task creation is now shared — multi-rep events work correctly</h3>
-        <p>Task creation was unified so multi-rep event setups no longer produce duplicate or missing tasks. Ordinary task edits and linked meeting recovery are also preserved when a save gets interrupted mid-flow.</p>
-        <span class="card-tag tag-fix">Tasks</span>
+        <div class="card-icon">📱</div>
+        <h3>Portal requests and buyer actions work on phones</h3>
+        <p>Request lists, buyer actions, and the portal header now fit and work properly on phone and tablet screens, not just desktop.</p>
+        <span class="card-tag tag-portal">Buyer Portal</span>
       </article>
 
     </div>
   </section>
 
   <section class="section">
-    <div class="section-title">📦 Proposals + Inventory</div>
+    <div class="section-title">👥 Portal management</div>
     <div class="card-grid">
 
       <article class="card">
-        <div class="card-icon">📐</div>
-        <h3>Proposal view is tighter — cells condensed and Days Supply simplified</h3>
-        <p>The Proposal layout got a cleanup pass: cells are more compact, and the Days Supply column shows the essential number without extra noise. The view fits more on screen without scrolling.</p>
-        <span class="card-tag tag-design">Proposals</span>
+        <div class="card-icon">🛒</div>
+        <h3>Abandoned carts have their own Portal tab</h3>
+        <p>Carts that buyers started but didn't finish now live in a dedicated tab with an open-cart indicator, so follow-up doesn't get lost among other requests.</p>
+        <span class="card-tag tag-mgmt">Portal Admin</span>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">📈</div>
+        <h3>Proposal rates on the Overview are measured against what was actually sent</h3>
+        <p>Overview KPIs for proposals now compare outcomes to proposals that were sent, and the Sent list can filter by several statuses at once.</p>
+        <span class="card-tag tag-mgmt">Proposals</span>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">✍️</div>
+        <h3>Message Bank copy keeps paragraph breaks and uses store names</h3>
+        <p>Saved message bodies can now have real paragraph breaks, and copy can pull in a store's external name automatically.</p>
+        <span class="card-tag tag-feature">Message Bank</span>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-title">📦 Orders + fulfillment</div>
+    <div class="card-grid">
+
+      <article class="card">
+        <div class="card-icon">🚚</div>
+        <h3>Incoming stock estimates are more accurate</h3>
+        <p>Orders that already arrived no longer block "incoming" estimates, and shelf-receipt timing now follows one consistent rule across Inventory.</p>
+        <span class="card-tag tag-fix">Inventory</span>
       </article>
 
       <article class="card">
         <div class="card-icon">📊</div>
-        <h3>VMI Inventory view has real data throughout — including sent emails and negative sellable</h3>
-        <p>The inventory screen now shows the actual email that was sent when you open "View email," surfaces negative sellable stock correctly, adds a low days-of-supply indicator, and correctly sorts the To Do list. Proposal activities are also recorded in the right place now.</p>
+        <h3>Proposal previews show each store's stock bars</h3>
+        <p>When you preview an automatic proposal, you now see the same By Store stock bars you'd see in Inventory, so you can sanity-check before it goes out.</p>
+        <span class="card-tag tag-feature">Auto-Proposals</span>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">🧭</div>
+        <h3>Reorder follow-up is clearer and the Needs reorder card responds instantly</h3>
+        <p>Store actions in the Reorder Queue are easier to read, and Show, Hide and dismiss on the Needs reorder card now update right away instead of on the next refresh.</p>
         <span class="card-tag tag-fix">Inventory</span>
       </article>
 
@@ -388,98 +423,21 @@
   </section>
 
   <section class="section">
-    <div class="section-title">🧪 Samples + Events</div>
-    <div class="card-grid">
-
-      <article class="card">
-        <div class="card-icon">📋</div>
-        <h3>Multi-store events now track samples per store — not just per event</h3>
-        <p>When a rep runs a demo or tasting across multiple stores, sample quantities are now saved separately for each store rather than as one lumped event total. This gives a cleaner record and correct per-store counts in reporting.</p>
-        <span class="card-tag tag-feature">Samples</span>
-      </article>
-
-      <article class="card">
-        <div class="card-icon">✅</div>
-        <h3>Samples save reliably when an event completes</h3>
-        <p>Samples are now written atomically when an eligible event is logged, so nothing slips through if the app is closed or connectivity drops mid-save. The workflow that completes a scheduled event also saves samples in the same step.</p>
-        <span class="card-tag tag-fix">Samples</span>
-      </article>
-
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="section-title">👥 Contacts + Portal</div>
+    <div class="section-title">📱 Contacts + Calendar</div>
     <div class="card-grid">
 
       <article class="card">
         <div class="card-icon">🔗</div>
-        <h3>Merging contacts now carries over buyer portal links</h3>
-        <p>When two contacts are merged, the destination contact now inherits all buyer portal access links from the source — previously those would be left behind. Notes and email history also follow in the same merge.</p>
+        <h3>Contact merges and chain contact saves are more reliable</h3>
+        <p>Merging contacts now keeps the right roles and signup links, saving a chain contact stays attached to its prompt, and contact history and order notes retry on their own if a save is interrupted.</p>
         <span class="card-tag tag-fix">Contacts</span>
       </article>
 
       <article class="card">
-        <div class="card-icon">💬</div>
-        <h3>Team members see buyer portal chat context in Intercom</h3>
-        <p>When a buyer reaches out via the portal chat, the CRM-side team view in Intercom now shows relevant context from their portal session — making it easier to pick up a conversation with full background.</p>
-        <span class="card-tag tag-feature">Buyer Portal</span>
-      </article>
-
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="section-title">📱 Dashboard + Analytics</div>
-    <div class="card-grid">
-
-      <article class="card">
-        <div class="card-icon">📊</div>
-        <h3>Dashboard cards, Top Drivers, and Anomaly Watch all fixed up</h3>
-        <p>Card display states that were showing incorrect loading or empty states are corrected. The "Top Drivers" comparison now correctly reflects last-order-month data, and the Anomaly Watch panel is wired in to flag unusual order-rhythm changes as they appear.</p>
-        <span class="card-tag tag-fix">Dashboard</span>
-      </article>
-
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="section-title">🏪 Store visibility + Alerts</div>
-    <div class="card-grid">
-
-      <article class="card">
-        <div class="card-icon">🚫</div>
-        <h3>Closed stores no longer show up on the public locator</h3>
-        <p>Stores that are marked closed in the CRM are now excluded from the public gimmemwah.com store finder. Previously a closed store could still appear on the map for shoppers.</p>
-        <span class="card-tag tag-fix">Store Locator</span>
-      </article>
-
-      <article class="card">
-        <div class="card-icon">📆</div>
-        <h3>Draft orders no longer affect "Next Delivery Date" on the locator</h3>
-        <p>The "next delivery" date shown on a store's map card now excludes orders that are still in Draft status. Only confirmed and later orders push the date forward — so the info shoppers see is accurate.</p>
-        <span class="card-tag tag-fix">Store Locator</span>
-      </article>
-
-      <article class="card">
-        <div class="card-icon">🔔</div>
-        <h3>Slack infra alerts got cleaner — identifier-only code blocks and change-triggered posting</h3>
-        <p>The CRM's internal Slack alerts now use code-formatted identifiers instead of mixed prose, include links where relevant, and post on change rather than on every check. Easier to scan at a glance.</p>
-        <span class="card-tag tag-infra">Alerts</span>
-      </article>
-
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="section-title">🌐 Public website</div>
-    <div class="card-grid">
-
-      <article class="card">
-        <div class="card-icon">🏷️</div>
-        <h3>Store locator shows the right status pill depending on which flavor view you're in</h3>
-        <p>In the "All MWAH" view, stores that carry both MWAH and Latte Lover now show both status pills side by side. When you switch to a specific flavor view, only that flavor's pill appears — no more mixed signals across views.</p>
-        <span class="card-tag tag-web">Public Website</span>
+        <div class="card-icon">📅</div>
+        <h3>Calendar and scheduled work moved to a single shared source</h3>
+        <p>Calendar entries and scheduled tasks now read from the same place in the app and in AI tools, so links and schedules stay consistent everywhere.</p>
+        <span class="card-tag tag-fix">Calendar</span>
       </article>
 
     </div>
@@ -488,16 +446,15 @@
   <section class="bts">
     <div class="bts-title">⚙️ Behind the scenes</div>
     <ul>
-      <li>Two CRM versions shipped: v102.72 on Nov 12 and v102.73 on Nov 15, covering automation, calendar reliability, and inventory work.</li>
-      <li>CRM nightly #infra-alerts roll-up added so the team gets a single daily digest of routine health checks.</li>
-      <li>Gmail send confirmation is now preserved even when the CRM's recording step fails — reps won't lose the sent state.</li>
-      <li>Email send memory leak fixed; hosted release image verification added to the deploy checklist.</li>
-      <li>Idle stream prevention added to the hosted CRM MCP to avoid quietly stalled background connections.</li>
-      <li>MCP gained store profile write tools (name, address, phone, website, chain) for agent-assisted data cleanup.</li>
-      <li>Route planner header polished; count badges centered; design-system empty states standardized across the CRM.</li>
-      <li>Ops metric mirror confirmed in sync after a paired metrics PR; byte-identical snapshot recorded.</li>
-      <li>Activity Log "Clear filters" control fixed — the button was no longer resetting the filter state.</li>
-      <li>Dependabot wave across CRM: babel/parser, Sentry, google-auth, BigQuery, Playwright, Vite, commander, svix, fast-xml-parser updated.</li>
+      <li>Three CRM versions shipped: v103.0 and v103.1 on Nov 17, and v103.2 on Nov 21.</li>
+      <li>Old, disconnected CRM code was retired, with guards so it can't sneak back in.</li>
+      <li>Deploys now skip stale builds and track delivery health.</li>
+      <li>Google Meet setup no longer runs out of memory.</li>
+      <li>Sample saves can no longer be left half-finished; Chain Detail event logging fixed.</li>
+      <li>Website: checks now run in parallel for faster reviews, with the same coverage.</li>
+      <li>Website: verified, Hosting-only releases added, with checks on production deploy inputs.</li>
+      <li>Retired the automatic proposal pilot setting now that sending has one control.</li>
+      <li>Routine dependency updates across the CRM, its server functions and agent tools.</li>
     </ul>
   </section>
 
@@ -509,7 +466,7 @@
       Questions? Drop them in <strong>#all-mwah</strong> on Slack.
     </div>
     <div class="footer-right">
-      <div class="footer-version">v102.73<span>latest deployed version</span></div>
+      <div class="footer-version">v103.2<span>latest deployed version</span></div>
     </div>
   </footer>
 

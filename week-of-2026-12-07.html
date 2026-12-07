@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MWAH — Week of November 23 – 29, 2026</title>
+  <title>MWAH — Week of November 30 – December 6, 2026</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -300,18 +300,18 @@
   <div class="hero-inner">
     <p class="hero-brand">MWAH CRM · Weekly Deploy Report</p>
     <h1>This week at MWAH</h1>
-    <p class="hero-date">November 23 – 29, 2026</p>
+    <p class="hero-date">November 30 – December 6, 2026</p>
     <div class="hero-stats">
       <div class="hero-stat">
-        <div class="hero-stat-num">20+</div>
+        <div class="hero-stat-num">30+</div>
         <div class="hero-stat-label">improvements shipped</div>
       </div>
       <div class="hero-stat">
-        <div class="hero-stat-num">4</div>
-        <div class="hero-stat-label">CRM versions deployed</div>
+        <div class="hero-stat-num">1</div>
+        <div class="hero-stat-label">CRM version (out Monday)</div>
       </div>
       <div class="hero-stat">
-        <div class="hero-stat-num">Map + Ask</div>
+        <div class="hero-stat-num">Proposals</div>
         <div class="hero-stat-label">biggest focus area</div>
       </div>
     </div>
@@ -322,23 +322,24 @@
 
   <section class="section">
     <div class="section-title">⭐ Highlights</div>
+    <p style="color:var(--text-secondary);margin:-8px 0 16px;">Everything below was built during the week and reached the app together in the release that went out early Monday morning.</p>
     <div class="card-grid">
 
       <article class="card highlight">
-        <div class="card-icon">🗺️</div>
+        <div class="card-icon">🚚</div>
         <div class="card-body">
-          <h3>The Map and route planner were rebuilt, with Saved Routes back on track</h3>
-          <p>The Map, its store filters and the route planner were rebuilt this week. Scheduling a visit or a whole saved route now works the same way from the Map and from Ask MWAH, and saved routes recover cleanly if a save is interrupted.</p>
-          <span class="card-tag tag-feature">Map + Routes</span>
+          <h3>Small Washington orders can now check out with a $50 delivery fee</h3>
+          <p>Buyers can place orders below the usual minimum by accepting a $50 delivery fee, shown the same way in the Shop and in buyer emails. Staff can waive the fee, and every waiver is recorded.</p>
+          <span class="card-tag tag-portal">Buyer checkout</span>
         </div>
       </article>
 
       <article class="card highlight">
-        <div class="card-icon">💬</div>
+        <div class="card-icon">✉️</div>
         <div class="card-body">
-          <h3>Ask MWAH gives shorter, more accurate answers</h3>
-          <p>Ask MWAH now answers concisely by default, leads how-to answers with the simplest option, and stays on the question you asked. It can also answer live store pace, monthly sample totals and exact store discounts.</p>
-          <span class="card-tag tag-feature">Ask MWAH</span>
+          <h3>Automatic proposals follow up, confirm and invite buyers to VMI</h3>
+          <p>An automatic proposal the buyer never opened can now be followed up with a fresh one after a set number of business days. Every order placed from a proposal now sends the buyer a confirmation email, and stores not yet on VMI are invited to try it.</p>
+          <span class="card-tag tag-feature">Proposals</span>
         </div>
       </article>
 
@@ -347,14 +348,27 @@
 
   <section class="section">
     <div class="section-title">🛍️ Buyer portal</div>
-    <p style="color:var(--text-secondary);margin:-8px 0 16px;">A quiet week for buyer-facing changes; one fix that buyers will feel.</p>
     <div class="card-grid">
 
       <article class="card">
+        <div class="card-icon">👋</div>
+        <h3>Proposal emails sound friendlier</h3>
+        <p>Proposal emails now greet one buyer by first name and a group as &ldquo;friends,&rdquo; and anyone added to a proposal gets their own approve link.</p>
+        <span class="card-tag tag-portal">Proposal emails</span>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">🔐</div>
+        <h3>Smoother sign-in and store access requests</h3>
+        <p>Buyer sign-in, password recovery and store access requests moved to the new foundation, and signed-in buyers stay on their page when they use the back button.</p>
+        <span class="card-tag tag-portal">Sign-in</span>
+      </article>
+
+      <article class="card">
         <div class="card-icon">🧾</div>
-        <h3>Cancelled orders hand back their credits cleanly</h3>
-        <p>When a buyer cancels an order, any credit applied to it is now returned in one step, and credits that were deleted, denied or still pending no longer count toward a store&rsquo;s balance.</p>
-        <span class="card-tag tag-fix">Credits</span>
+        <h3>Order receipts are easier to read</h3>
+        <p>The buyer order receipt lines up cleanly and keeps delivery details together. Shop, reorder, Store Credit, My Profile, My Stores and VMI settings all moved to the new foundation without changing how they look.</p>
+        <span class="card-tag tag-fix">Portal</span>
       </article>
 
     </div>
@@ -365,10 +379,31 @@
     <div class="card-grid">
 
       <article class="card">
-        <div class="card-icon">🗂️</div>
-        <h3>Proposal History sorts by buyer activity and approval date</h3>
-        <p>Proposal History can now be sorted by the latest buyer activity or by approval date, and the order holds when the list refreshes or a buyer approves from the portal.</p>
+        <div class="card-icon">✏️</div>
+        <h3>Edit and place an order for the buyer</h3>
+        <p>From Proposal History or Waiting on buyer, sales can set the quantities a buyer asked for and place the order for them. It counts as a proposal that became an order.</p>
         <span class="card-tag tag-mgmt">Proposals</span>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">⚙️</div>
+        <h3>Automatic proposal settings, organized by stage</h3>
+        <p>Settings are now grouped by the stage of a proposal they shape, from sending through the email, and Global settings open as their own full page.</p>
+        <span class="card-tag tag-mgmt">Automatic proposals</span>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">📣</div>
+        <h3>Accepted automatic proposals show up in Slack</h3>
+        <p>When a buyer accepts an automatic proposal, the new order now posts to a dedicated fulfillment channel. Store drills also say Expired, Replaced or Cancelled clearly.</p>
+        <span class="card-tag tag-mgmt">Alerts</span>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">📥</div>
+        <h3>A tidier Portal Inbox</h3>
+        <p>Processed delivery contacts now collapse and page instead of piling up, and registration cards line up better, including on phones.</p>
+        <span class="card-tag tag-design">Inbox</span>
       </article>
 
     </div>
@@ -379,87 +414,87 @@
     <div class="card-grid">
 
       <article class="card">
-        <div class="card-icon">🚚</div>
-        <h3>Orders and the Fulfillment table moved to a new foundation</h3>
-        <p>The staff Orders flow, from Store and Map through Fulfillment, and the packing grid look and work the same, but two people editing packing or delivery details at once no longer overwrite each other.</p>
-        <span class="card-tag tag-feature">Fulfillment</span>
+        <div class="card-icon">📅</div>
+        <h3>Date requests no longer block GrowFlow tracking</h3>
+        <p>While a buyer&rsquo;s delivery date request waits for an answer, only Packed and Ready to Ship stay locked, so Fulfillment can still mark which orders are in GrowFlow.</p>
+        <span class="card-tag tag-fix">Fulfillment</span>
       </article>
 
       <article class="card">
-        <div class="card-icon">🔁</div>
-        <h3>Order history and CSV exports stay in sync when you sort</h3>
-        <p>Sorting a column now keeps on-screen history and the downloaded CSV on the same results, and sample reorders and the VMI confirmation preview were corrected.</p>
-        <span class="card-tag tag-fix">Orders</span>
+        <div class="card-icon">🤝</div>
+        <h3>Pay a held deal anyway when a store just misses</h3>
+        <p>Admins can now pay out a held deal whose volume target was missed, and it counts toward commission. The price group form was reorganized and lists every window the deal has run.</p>
+        <span class="card-tag tag-feature">Deals + commission</span>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">🏪</div>
+        <h3>Store Detail shows Created and Delivery Date</h3>
+        <p>Store orders now show when each order was created and its delivery date side by side. Samples cards are simpler, and a sample&rsquo;s PO number opens the order.</p>
+        <span class="card-tag tag-feature">Store Detail</span>
       </article>
 
       <article class="card">
         <div class="card-icon">🧮</div>
-        <h3>Admin Reconciliation got the same protection</h3>
-        <p>Admin Reconciliation moved to the new foundation too, and order alerts and email recovery are guarded so they don&rsquo;t get lost during live refreshes.</p>
+        <h3>Reconciliation reviews always have a way out</h3>
+        <p>Every settlement and GrowFlow review state now has a working next step, so orders no longer get stuck after their GrowFlow lines change.</p>
         <span class="card-tag tag-fix">Reconciliation</span>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">🏭</div>
+        <h3>Warehouse stock and package details corrected</h3>
+        <p>Published stock and package details on the Warehouse page were corrected, and product and package IDs stay visible while you scroll.</p>
+        <span class="card-tag tag-fix">Warehouse</span>
       </article>
 
     </div>
   </section>
 
   <section class="section">
-    <div class="section-title">📱 Stores, People + Visit Prep</div>
+    <div class="section-title">📱 Dashboard + mobile</div>
     <div class="card-grid">
 
       <article class="card">
-        <div class="card-icon">🏪</div>
-        <h3>A rebuilt Stores workspace with dedicated edit pages</h3>
-        <p>The Store Directory and store profile were rebuilt, and People and Stores now open on their own edit pages. Unsaved edits are protected, and tags can be managed right from the Map.</p>
-        <span class="card-tag tag-feature">Stores</span>
-      </article>
-
-      <article class="card">
-        <div class="card-icon">📋</div>
-        <h3>Visit Prep pulls everything into one briefing, now with tabs</h3>
-        <p>Visit Prep shows store details, orders, samples and proposals together, with drilldowns into each order. On phones it is split into tabs so it is easier to read.</p>
-        <span class="card-tag tag-feature">Visit Prep</span>
-      </article>
-
-      <article class="card">
-        <div class="card-icon">🕘</div>
-        <h3>One activity history for stores and contacts</h3>
-        <p>Store and contact activity history now come from the same place in the CRM, quick views and Ask MWAH, with duplicate emails across store copies cleaned up.</p>
-        <span class="card-tag tag-feature">Activity</span>
+        <div class="card-icon">⚡</div>
+        <h3>Ask MWAH answers faster</h3>
+        <p>Ask MWAH now responds faster and shows progress while it works, without giving up accuracy.</p>
+        <span class="card-tag tag-feature">Ask MWAH</span>
       </article>
 
       <article class="card">
         <div class="card-icon">📱</div>
-        <h3>Store Detail and the Map fit better on phones</h3>
-        <p>Store Detail centers its header and lines up its columns on phones, the Find my location button uses a clear location arrow, and Map action buttons are spaced properly.</p>
+        <h3>Better on phones, faster to sign in</h3>
+        <p>Several CRM screens fit phones better, keyboard workflows were fixed, and sign-in loads faster.</p>
         <span class="card-tag tag-design">Mobile</span>
       </article>
 
       <article class="card">
-        <div class="card-icon">📌</div>
-        <h3>Choose where the Ask MWAH button sits</h3>
-        <p>You can now set where the Ask MWAH launcher appears, and Map controls are quieter and stay reachable in the expanded phone planner.</p>
-        <span class="card-tag tag-design">Ask MWAH</span>
-      </article>
-
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="section-title">🌐 Public website</div>
-    <div class="card-grid">
-
-      <article class="card">
-        <div class="card-icon">☕</div>
-        <h3>Latte Lover is now a core flavor on Find Us</h3>
-        <p>The limited-time Latte Lover view on the Find Us map ended now that it is part of the core lineup. Old flavor links fall back quietly to the regular map instead of showing an error.</p>
-        <span class="card-tag tag-web">gimmemwah.com</span>
+        <div class="card-icon">📊</div>
+        <h3>The Dashboard loads more smoothly</h3>
+        <p>While the Dashboard loads, its placeholder now matches the real board, and if totals are briefly unavailable they recover in place without a reload.</p>
+        <span class="card-tag tag-design">Dashboard</span>
       </article>
 
       <article class="card">
-        <div class="card-icon">📍</div>
-        <h3>Limited-flavor views end on a set date</h3>
-        <p>Each limited-flavor view on the store locator now has a built-in end date, and the State filter hides itself when there is only one option.</p>
-        <span class="card-tag tag-web">gimmemwah.com</span>
+        <div class="card-icon">📈</div>
+        <h3>Insights and Trends cleaned up</h3>
+        <p>Insights paging was fixed, Trends charts line up properly, and charts now redraw correctly in Dark mode.</p>
+        <span class="card-tag tag-fix">Insights</span>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">🔗</div>
+        <h3>Chains sort A to Z, with clickable headers</h3>
+        <p>The Chains list now sorts alphabetically by default, and you can click any column header to sort by it.</p>
+        <span class="card-tag tag-feature">Chains</span>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">🏆</div>
+        <h3>Contests and Visit Prep are more reliable</h3>
+        <p>Contest history now collapses and interrupted contest saves recover, and Visit Prep store briefing exports were fixed.</p>
+        <span class="card-tag tag-fix">Contests + Visit Prep</span>
       </article>
 
     </div>
@@ -468,14 +503,14 @@
   <section class="bts">
     <div class="bts-title">⚙️ Behind the scenes</div>
     <ul>
-      <li>Four CRM versions shipped: v103.5 and v103.6 on Nov 25, v103.7 on Nov 27, and v103.8 at midnight into Nov 28.</li>
-      <li>Some changes merged Nov 28–29 reach the app with the next release.</li>
-      <li>Security hardening on legacy workspace access and link and text safety checks.</li>
-      <li>The public store feed stopped publishing data for the retired Latte Lover and Pearanormal views.</li>
-      <li>An old, unused follow-up scheduler was retired.</li>
-      <li>CRM tools for AI agents are easier to discover, plus an SDK upgrade.</li>
-      <li>Obsolete CRM files retired and the feature map refreshed.</li>
-      <li>Website: launch-view monitoring now mirrors the site and is pinned by a test.</li>
+      <li>Nearly every remaining staff and buyer screen moved to the CRM&rsquo;s new foundation this week, with side-by-side checks against the old versions.</li>
+      <li>No CRM release went out during the week; v103.9 shipped early Monday, Dec 7, carrying all of it.</li>
+      <li>Scheduled Gmail sends recover if they are interrupted.</li>
+      <li>Buyer portal files refresh reliably after a release.</li>
+      <li>Error reports stop flagging contact edits a rep simply abandoned.</li>
+      <li>Fixed two test failures caused by the December 1 calendar rollover.</li>
+      <li>Stronger rules and testing for AI agents working in the CRM.</li>
+      <li>Website: no changes this week.</li>
       <li>Routine dependency updates across the CRM and its server functions.</li>
     </ul>
   </section>
@@ -488,7 +523,7 @@
       Questions? Drop them in <strong>#all-mwah</strong> on Slack.
     </div>
     <div class="footer-right">
-      <div class="footer-version">v103.8<span>latest deployed version</span></div>
+      <div class="footer-version">v103.9<span>latest deployed version</span></div>
     </div>
   </footer>
 

@@ -12,7 +12,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ops — Week of November 24–30, 2026</title>
+    <title>Ops — Week of December 1–7, 2026</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -287,56 +287,168 @@
     <!-- ── HERO ────────────────────────────────────────────────── -->
     <header class="hero">
       <div class="hero-eyebrow">Chronicle · Ops Platform</div>
-      <h1>A quiet week: the assistant got more helpful</h1>
-      <p class="hero-sub">Smarter follow-through in chat, and visit prep that matches the CRM.</p>
+      <h1>Purchase Orders, shipments and invoices got simpler</h1>
+      <p class="hero-sub">One list for purchase orders, shared vendor notes, merge tools for shipments, and tidier pages across Ops.</p>
       <div class="hero-stats">
         <!-- 2–3 stat cards. Figures use .tnum. Keep them counts, not dollars. -->
         <div class="hero-stat">
-          <div class="hero-stat-num tnum">3</div>
+          <div class="hero-stat-num tnum">16</div>
           <div class="hero-stat-label">improvements</div>
         </div>
         <div class="hero-stat">
-          <div class="hero-stat-num tnum">2</div>
+          <div class="hero-stat-num tnum">5</div>
           <div class="hero-stat-label">areas touched</div>
         </div>
         <div class="hero-stat">
-          <div class="hero-stat-num">Assistant</div>
+          <div class="hero-stat-num">Shipments</div>
           <div class="hero-stat-label">biggest area</div>
         </div>
       </div>
     </header>
 
     <main class="content">
+      <!-- ══ SECTION (repeat per category) ════════════════════════
+         Categories, in order, drop any that are empty:
+           ⭐ Highlights of the week   (use .card.lead)
+           💰 Money & profit
+           🧾 Invoices & expenses
+           📊 Dashboards & reports
+           🔌 Integrations & sync
+           🧭 Navigation & experience
+           🐞 Fixes & polish
+         Section title is a DECLARATIVE sentence, not a noun label. -->
       <section class="section">
-        <div class="section-title">⭐ The in-app assistant can now help move approvals and orders along</div>
-        <div class="section-note">A quiet week, with the assistant doing more of the follow-through.</div>
+        <div class="section-title">⭐ The biggest wins make purchase orders and shipments easier to manage</div>
+        <div class="section-note">Three changes that touch everyday work.</div>
         <div class="section-rule"></div>
         <div class="card-grid">
           <article class="card lead">
-            <div class="card-icon">✅</div>
-            <h3>Confirm approvals right in chat</h3>
-            <p>The assistant can now check and confirm that an approval was given by the right person, without anyone leaving the conversation.</p>
-            <span class="card-tag">Assistant</span>
+            <div class="card-icon">📋</div>
+            <h3>Purchase Orders are now one simple list</h3>
+            <p>Both Purchase Orders pages now show a single table with a Status dropdown, so you can find what you need without switching between views.</p>
+            <span class="card-tag">Purchase Orders</span>
           </article>
-<article class="card lead">
-            <div class="card-icon">📦</div>
-            <h3>Apply confirmed ordering changes</h3>
-            <p>Once a person has confirmed an ordering change, the assistant can apply it for them, so approved changes no longer need to be re-entered by hand.</p>
-            <span class="card-tag">Ordering</span>
+          <article class="card lead">
+            <div class="card-icon">💬</div>
+            <h3>Vendors and our team can trade notes in one place</h3>
+            <p>Notes on purchase orders, invoices and shipments now go both ways, so questions and answers stay attached to the item they are about.</p>
+            <span class="card-tag">Collaboration</span>
+          </article>
+          <article class="card lead">
+            <div class="card-icon">🚚</div>
+            <h3>Duplicate shipments can be merged, and split ones can be joined</h3>
+            <p>You can fold a duplicate shipment into the one that stays, and add a second part to a shipment that shares a tracking number.</p>
+            <span class="card-tag">Shipments</span>
           </article>
         </div>
       </section>
 
       <section class="section">
-        <div class="section-title">🔌 Visit prep numbers now line up with the CRM</div>
-        <div class="section-note">Both tools describe store sample activity the same way.</div>
+        <div class="section-title">🧾 Invoices and receiving are clearer</div>
+        <div class="section-note">Fewer confusing messages and more of the right details.</div>
+        <div class="section-rule"></div>
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-icon">🔢</div>
+            <h3>One invoice number across a vendor&#x27;s shipments</h3>
+            <p>The vendor page now shows a single Invoice Number over all of that vendor&#x27;s shipments.</p>
+            <span class="card-tag">Invoices</span>
+          </article>
+          <article class="card">
+            <div class="card-icon">🧾</div>
+            <h3>A vendor&#x27;s own invoice number shows even without a PO</h3>
+            <p>When an invoice does not name a purchase order, the vendor&#x27;s own invoice number now appears on the shipment.</p>
+            <span class="card-tag">Invoices</span>
+          </article>
+          <article class="card">
+            <div class="card-icon">🛑</div>
+            <h3>Receiving problems are explained in plain words</h3>
+            <p>When something blocks a receipt, you now see what needs fixing instead of an internal error.</p>
+            <span class="card-tag">Receiving</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-title">🔌 Sync with the CRM keeps growing</div>
+        <div class="section-note">More of the CRM now shows up in Ops automatically.</div>
         <div class="section-rule"></div>
         <div class="card-grid">
           <article class="card">
             <div class="card-icon">🔄</div>
-            <h3>Matching definitions for store visits and samples</h3>
-            <p>Ops now uses the same definitions as the CRM for visit preparation and sample counts, so the same store tells the same story in both places.</p>
+            <h3>Sample events and store details now come across from the CRM</h3>
+            <p>Ops now mirrors the CRM&#x27;s Samples events and store definitions, so both systems agree.</p>
             <span class="card-tag">Sync</span>
+          </article>
+          <article class="card">
+            <div class="card-icon">📧</div>
+            <h3>Tracking emails are matched to the right vendor more reliably</h3>
+            <p>Tracking emails from a matched vendor are no longer held back by a short name or a truck carrier line.</p>
+            <span class="card-tag">Sync</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-title">🧭 Pages are tidier and quicker to scan</div>
+        <div class="section-note">A design review pass across the busiest pages.</div>
+        <div class="section-rule"></div>
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-icon">🎛️</div>
+            <h3>Compact filter rows on Shipments, Purchase Orders, Inventory and Catalog</h3>
+            <p>Filters now take up one slim row, with a Market menu and rebuilt tabs, leaving more room for the list itself.</p>
+            <span class="card-tag">Filters</span>
+          </article>
+          <article class="card">
+            <div class="card-icon">🪟</div>
+            <h3>Shipments has a steadier layout</h3>
+            <p>The shipment list keeps a fixed frame and opens a single detail popup, with consistent dialogs throughout.</p>
+            <span class="card-tag">Shipments</span>
+          </article>
+          <article class="card">
+            <div class="card-icon">🧹</div>
+            <h3>Clear filters now returns to All markets</h3>
+            <p>On Purchase Orders, clearing filters resets the market too.</p>
+            <span class="card-tag">Purchase Orders</span>
+          </article>
+          <article class="card">
+            <div class="card-icon">🔤</div>
+            <h3>Text is easier to read</h3>
+            <p>Type across Ops was retuned for a clearer scale, a medium weight and softer ink.</p>
+            <span class="card-tag">Look &amp; feel</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-title">🐞 Fixes and polish</div>
+        <div class="section-note">Small things that were getting in the way.</div>
+        <div class="section-rule"></div>
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-icon">🧩</div>
+            <h3>Merge picker rows no longer overlap</h3>
+            <p>Picking a shipment to merge into is now easy to read and click.</p>
+            <span class="card-tag">Fix</span>
+          </article>
+          <article class="card">
+            <div class="card-icon">🗺️</div>
+            <h3>Shipments keep their route when an addition is applied</h3>
+            <p>Applying an addition no longer drops the shipment&#x27;s route.</p>
+            <span class="card-tag">Fix</span>
+          </article>
+          <article class="card">
+            <div class="card-icon">♻️</div>
+            <h3>Fewer false errors after a page reload</h3>
+            <p>Requests cut off by a page reload are no longer reported as problems.</p>
+            <span class="card-tag">Fix</span>
+          </article>
+          <article class="card">
+            <div class="card-icon">🛠️</div>
+            <h3>A duplicate-shipment error and a few access and email review glitches are fixed</h3>
+            <p>Several small errors on Shipments, Team access and email review were cleaned up.</p>
+            <span class="card-tag">Fix</span>
           </article>
         </div>
       </section>
@@ -345,7 +457,7 @@
         <div class="bts">
           <div class="bts-title">⚙️ Behind the scenes</div>
           <ul>
-            <li>Routine software updates and a connector upgrade to keep integrations current.</li>
+            <li>Pages load faster with fewer repeated reads and smaller packages, plus routine security and library updates.</li>
           </ul>
         </div>
       </section>
@@ -357,7 +469,7 @@
         Ops Platform (Chronicle) — what landed this week.<br />Questions? Drop them in
         <strong>#all-mwah</strong> on Slack.
       </div>
-      <div class="tnum">Week of November 24–30, 2026</div>
+      <div class="tnum">Week of December 1–7, 2026</div>
     </footer>
   </body>
 </html>
